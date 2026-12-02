@@ -8,7 +8,7 @@ import { ProfileTab } from './components/ProfileTab';
 import { StatsTab } from './components/StatsTab';
 import { ClassTab } from './components/ClassTab';
 import { InventoryTab } from './components/InventoryTab';
-import { EquipmentTab } from './components/EquipmentTab';
+import EquipmentTab from './components/EquipmentTab';
 import { BiographyTab } from './components/BiographyTab';
 import { tabPillTransition } from '../../components/ui/motionVariants';
 
